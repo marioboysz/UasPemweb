@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Task Manager Kelompok</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">TK</span>
+    <div>
+      <h1>Task Manager Kelompok</h1>
+      <p>Kelola tugas tim dalam satu papan</p>
+    </div>
+  </div>
+  <button id="btnNewTask" class="btn-primary">+ Tugas Baru</button>
+</header>
+
+<main class="board" id="board">
+  <section class="column" data-status="todo">
+    <h2>Belum Dikerjakan <span class="count" id="count-todo">0</span></h2>
+    <div class="task-list" id="list-todo"></div>
+  </section>
+
+  <section class="column" data-status="progress">
+    <h2>Sedang Dikerjakan <span class="count" id="count-progress">0</span></h2>
+    <div class="task-list" id="list-progress"></div>
+  </section>
+
+  <section class="column" data-status="done">
+    <h2>Selesai <span class="count" id="count-done">0</span></h2>
+    <div class="task-list" id="list-done"></div>
+  </section>
+</main>
+
+<!-- Modal Form Tambah / Edit Task -->
+<div class="modal-overlay" id="modalOverlay">
+  <form class="modal" id="taskForm">
+    <h2 id="modalTitle">Tugas Baru</h2>
+    <input type="hidden" id="taskId" />
+
+    <label>Judul Tugas</label>
+    <input type="text" id="title" placeholder="Contoh: Membuat desain UI" required />
+
+    <label>Deskripsi</label>
+    <textarea id="description" rows="3" placeholder="Detail tugas..."></textarea>
+
+    <label>Ditugaskan ke</label>
+    <input type="text" id="assignee" placeholder="Nama anggota" />
+
+    <div class="form-row">
+      <div>
+        <label>Status</label>
+        <select id="status">
+          <option value="todo">Belum Dikerjakan</option>
+          <option value="progress">Sedang Dikerjakan</option>
+          <option value="done">Selesai</option>
+        </select>
+      </div>
+      <div>
+        <label>Deadline</label>
+        <input type="date" id="deadline" />
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn-ghost" id="btnCancel">Batal</button>
+      <button type="submit" class="btn-primary" id="btnSave">Simpan</button>
+    </div>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

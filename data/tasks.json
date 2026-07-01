@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Setup Repository GitHub",
+    "description": "Membuat repository dan push source code awal",
+    "assignee": "Anggota A",
+    "status": "done",
+    "deadline": "2026-07-05",
+    "createdAt": "2026-06-30T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Desain Database",
+    "description": "Merancang struktur data untuk tugas kelompok",
+    "assignee": "Anggota B",
+    "status": "progress",
+    "deadline": "2026-07-08",
+    "createdAt": "2026-06-30T10:05:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "kalkulus",
+    "description": "mencari bilangan bulat",
+    "assignee": "maratua",
+    "status": "done",
+    "deadline": "2026-07-09",
+    "createdAt": "2026-07-01T11:34:14.366Z"
+  }
+]

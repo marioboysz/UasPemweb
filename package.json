@@ -1,0 +1,16 @@
+{
+  "name": "task-manager-kelompok",
+  "version": "1.0.0",
+  "description": "Aplikasi Manajemen Tugas Kelompok (Task Management Web App) - CRUD sederhana dengan Express + JSON file database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
